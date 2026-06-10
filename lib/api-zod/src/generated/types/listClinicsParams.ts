@@ -10,4 +10,5 @@ export type ListClinicsParams = {
 page?: number;
 limit?: number;
 areaId?: string;
+q?: string;
 };
